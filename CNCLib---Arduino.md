@@ -74,8 +74,3 @@ G-CODE
 
     T - Select Tool - The tool library is stored in the flash
 
-VC
-
-    .net Library for communication with Arduino
-    WPF Control-panel
-    HPGL Parse (convert HPGL to GCode)
