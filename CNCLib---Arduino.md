@@ -1,5 +1,3 @@
-Welcome to the CNCLib wiki!
-
 Arduino stepper library
 
     Stepping library with acceleration support
