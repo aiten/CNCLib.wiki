@@ -52,11 +52,11 @@ CNCLib- Extension Commands
 
 | Code  | Support  | Description               |
 |-------|----------|---------------------------|
-| `?`   | Basic    | `Print OK and position`   |
-| `&`   | Extended | `Print Debug information` |
-| `!`   | Extended | `Kill/Abort`              |
-| `!!!` | Extended | `Resurrect after Kill`    |
-| `$`   | Basic    | `EEprom configuration`    |
+| `?`   | Basic    | Print OK and position     |
+| `&`   | Extended | Print Debug information   |
+| `!`   | Extended | Kill/Abort                |
+| `!!!` | Extended | Resurrect after Kill      |
+| `$`   | Basic    | EEprom configuration      |
 
 
 M-Commands for SD
