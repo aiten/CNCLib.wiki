@@ -5,4 +5,4 @@ used.
 
 Hallo![]
 
-![MachineSetup3](https:images/MachineSetup.png)
+[[images/MachineSetup.png]]
