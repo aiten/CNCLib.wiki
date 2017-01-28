@@ -1,5 +1,3 @@
-Arduino
-=======
 
 The library supports a big range of Arduino hardware
 
