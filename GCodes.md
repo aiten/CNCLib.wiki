@@ -10,20 +10,20 @@ G-Commands
 | G2 / G3              | Basic         | Arc move clockwise or counterclockwise |
 | G4                   | Basic         | Dwell                                  |
 | G10                  | Extended      | Specify G54 Preset                     |
-| `G17, G18, G19`      | Basic         | `plan selection`                       |
-| G20                  | Basic         | `set inch`                             |
-| G21                  | Basic         | `set mm (I use)`                       |
-| G28                  | Basic         | `reference move`                       |
-| G31                  | Basic         | `probe, e.g. for tools length`         |
-| `G40,G41,G42`        | Not supported | `cutter radius compensation, in work`  |
-| `G43, G49`           | Extended      | `tools height`                         |
-| `G53-G59`            | Extended      | `Offset`                               |
-| `G61, G64`           | Basic         | `Velocity mode`                        |
-| `G68, G69`           | Extended      | `Rotation`                             |
-| `G73, G81, G82, G83` | Extended      | `drill cycle`                          |
-| `G90`                | Basic         | `absolut mode`                         |
-| `G91`                | Basic         | `relative mode`                        |
-| `G98, G99`           | Extended      | `cycle drill mode`                     |
+| G17, G18, G19        | Basic         | plan selection                         |
+| G20                  | Basic         | set inch                               |
+| G21                  | Basic         | set mm (I use)                         |
+| G28                  | Basic         | reference move                         |
+| G31                  | Basic         | probe, e.g. for tools length           |
+| G40,G41,G42          | Not supported | cutter radius compensation, in work    |
+| G43, G49             | Extended      | tools height                           |
+| G53-G59              | Extended      | Offset                                 |
+| G61, G64             | Basic         | Velocity mode                          |
+| G68, G69             | Extended      | Rotation                               |
+| G73, G81, G82, G83   | Extended      | drill cycle                            |
+| G90                  | Basic         | absolut mode                           |
+| G91                  | Basic         | relative mode                          |
+| G98, G99             | Extended      | cycle drill mode                       |
 
 
 M-Commands
