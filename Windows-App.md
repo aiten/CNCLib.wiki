@@ -5,4 +5,4 @@ used.
 
 Hallo![]
 
-(https://github.com/aiten/CNCLib/wiki/images/MachineSetup.png)
+![MachineSetup3](https:images/MachineSetup.png)
