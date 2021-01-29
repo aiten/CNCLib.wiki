@@ -5,7 +5,7 @@ G-Commands
 | Code                 | Support       | Description                            |
 |----------------------|---------------|----------------------------------------|
 | ‘\#’                 | Extended      | Parameter                              |
-| G0                   | Basic         | Rapit move, not cutting                |
+| G0                   | Basic         | Rapid move, not cutting                |
 | G1                   | Basic         |                                        |
 | G2 / G3              | Basic         | Arc move clockwise or counterclockwise |
 | G4                   | Basic         | Dwell                                  |
